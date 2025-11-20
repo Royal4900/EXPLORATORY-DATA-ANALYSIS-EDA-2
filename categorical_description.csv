@@ -1,0 +1,8 @@
+,count,unique,top,freq
+Name,891,891,"Braund, Mr. Owen Harris",1
+Sex,891,2,male,577
+Ticket,891,681,347082,7
+Cabin,204,147,G6,4
+Embarked,889,3,S,644
+Deck,204,8,C,59
+Title,0,0,,
